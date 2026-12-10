@@ -1,0 +1,1 @@
+Hi, this is a fully AI-ready Fortnite Macro that simulates the letter G in the select edit, if you want to add another font, you can change it in FortniteMacro.ps1, but if you don't trust this, Calud AI will be able to replace it for you, just tell it what you want
